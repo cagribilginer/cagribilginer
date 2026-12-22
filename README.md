@@ -1,101 +1,80 @@
-# 💫 About Me
+<img src="./assets/hero.svg" width="100%" alt="Çağrı Bilginer, Computer Engineer. I build games, mobile apps and web projects. Pixel art of him running along the Istanbul waterfront with a Himalayan cat">
 
-- 🎓 **Computer Engineering** graduate from **Koç University**
-- 🎮 Currently building **PocketPet**, a mobile game, with **Unity & C#**
-- 🌊 SSI Divemaster — spent a month working on a dive boat in Kaş, Türkiye
-- 💬 Ask me about **anything you want**
-- ⚡ Fun fact - The first "computer bug" was an actual bug!
+<p align="center">
+  <a href="https://cagribilginer.github.io" title="Portfolio"><img src="./assets/link-portfolio.svg" width="60" alt="Portfolio"></a>
+  <a href="https://cagribilginer.github.io/assets/Cagri_Bilginer_CV.pdf" title="Resume"><img src="./assets/link-resume.svg" width="60" alt="Resume"></a>
+  <a href="https://linkedin.com/in/cagribilginer" title="LinkedIn"><img src="./assets/link-linkedin.svg" width="60" alt="LinkedIn"></a>
+  <a href="mailto:cagribilginer.dev@gmail.com" title="Email"><img src="./assets/link-email.svg" width="60" alt="Email"></a>
+  <a href="https://instagram.com/cagri.bilginer" title="Instagram"><img src="./assets/link-instagram.svg" width="60" alt="Instagram"></a>
+</p>
 
----
+Computer Engineering graduate of Koç University, based in Istanbul. Open to software and game development roles.
 
-## 🌐 Connect With Me
+<h3><img src="./assets/head-now.svg" width="100%" alt="Now"></h3>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cagribilginer.github.io)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cagribilginer.dev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/cagribilginer)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cagri.bilginer)
----
+<img src="./assets/now.svg" width="100%" alt="Pixel art of Çağrı coding at his desk at night, a Himalayan cat next to the monitor and Istanbul in the window">
 
-## 💻 Tech Stack
+Building **PocketPet**, a mobile pet simulation game, in Unity and C#.
 
-### Programming Languages
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-%23FA7343.svg?style=for-the-badge&logo=swift&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+<h3><img src="./assets/head-work.svg" width="100%" alt="Selected work"></h3>
 
-### Game Development
-![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://cagribilginer.github.io"><img src="./assets/portfolio.gif" width="100%" alt="A diver swims through my portfolio site and bumps into a project card to open it"></a>
+      <h3><a href="https://cagribilginer.github.io">My portfolio, as a small physics game</a></h3>
+      Swim the diver into a card to open it. Every job, project and skill is a real physics body in the water.
+      <br><br><code>TypeScript</code> <code>Next.js</code> <code>Matter.js</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kumap.hub.ku.edu.tr"><img src="./assets/kumap.jpg" width="100%" alt="KUMap campus map, indoor route and saved places"></a>
+      <h3><a href="https://kumap.hub.ku.edu.tr">KUMap</a></h3>
+      A live campus map for Koç University with search, saved places and indoor routes between classrooms. Built by a team of three and published on Koç Hub.
+      <br><br><code>Flutter</code> <code>Dart</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/active.jpg" width="100%" alt="ACTIVE companion chat, AR place card and route map">
+      <h3>ACTIVE</h3>
+      An AR travel companion built by a team of four. I worked on the Flutter app and its native Swift/ARKit layer, where LiDAR depth fades markers behind real buildings.
+      <br><br><code>Flutter</code> <code>Swift</code> <code>ARKit</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://epl-predictor-2026.vercel.app"><img src="./assets/epl-predictor.jpg" width="100%" alt="EPL Predictor dashboard with model accuracy, confusion matrix and recent match predictions"></a>
+      <h3><a href="https://epl-predictor-2026.vercel.app">EPL Predictor</a></h3>
+      Predicts Premier League results in two steps: expected goals first, then win, draw or loss. A React dashboard shows each prediction next to the real score. Built by a team of two.
+      <br><br><code>Python</code> <code>XGBoost</code> <code>React</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/cagribilginer/RokueQuest-A-Roguelike-Adventure-with-Java"><img src="./assets/rokuequest.jpg" width="100%" alt="RokueQuest dungeon hall with hero, wizard and inventory"></a>
+      <h3><a href="https://github.com/cagribilginer/RokueQuest-A-Roguelike-Adventure-with-Java">RokueQuest</a></h3>
+      A dungeon game where you design the halls, then race the clock to find each hidden rune while archers, fighters and wizards get in the way. University team project.
+      <br><br><code>Java</code> <code>JavaFX</code>
+    </td>
+  </tr>
+</table>
 
-### Frontend & Mobile
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![XAML](https://img.shields.io/badge/XAML-%230C54C2.svg?style=for-the-badge&logo=xamarin&logoColor=white)
+<h3><img src="./assets/head-experience.svg" width="100%" alt="Experience"></h3>
 
-### Databases & Cache
-![SQL](https://img.shields.io/badge/SQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-%231E90FF.svg?style=for-the-badge&logo=qdrant&logoColor=white)
+- **Vertigo Games**, Game Developer Intern (Nov 2026)
+- **Yapı Kredi Teknoloji**, Software Engineer Intern (Feb – Jun 2026)
+- **TEGSOFT**, Test Engineer Intern (Jul – Sep 2025)
+- **IBTECH**, Software Engineer Intern (Sep 2024 – Feb 2025)
 
-### DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-%230B0D0E.svg?style=for-the-badge&logo=railway&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-%23000000.svg?style=for-the-badge&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-%2300D4FF.svg?style=for-the-badge&logo=cursor&logoColor=black)
+<h3><img src="./assets/head-background.svg" width="100%" alt="Background"></h3>
 
-### Design
-![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+- B.S. in Computer Engineering, Koç University
+- SSI Divemaster; spent a month working on a dive boat in Kaş, Türkiye
+- Former board member of KUSAS, Koç University's underwater sports club
+- Captain of the Koç Ramses ultimate frisbee team in the 2023–2024 season
 
----
+<h3><img src="./assets/head-contact.svg" width="100%" alt="Get in touch"></h3>
 
-## 📊 GitHub Statistics
+Ask me about anything, especially games, mobile apps or something we could build together.
 
-![Stats](./profile/stats.svg)
-![Languages](./profile/languages.svg)
+The easiest ways to reach me are [email](mailto:cagribilginer.dev@gmail.com) and [LinkedIn](https://linkedin.com/in/cagribilginer).
 
----
-
-## 🎯 What I'm Working On
-
-- 🎮 Building **PocketPet**, a mobile pet simulation game, in Unity & C#
-- 🏰 Led development on **RokueQuest**, a Java/Swing roguelike dungeon crawler
-- 📱 Cross-platform apps with Flutter, React, and native Swift/ARKit
-- 🧠 Exploring AI-assisted development workflows
-
----
-
-## 🏆 Background
-
-- 🎓 B.S. in Computer Engineering, Koç University
-- 💼 Software engineering internships at Yapı Kredi Teknoloji, IBTECH, and TEGSOFT
-- 🎮 Strong foundation in OOP, game architecture, and design patterns
-- 🌊 SSI Divemaster, former board member of KUSAS (Koç University Underwater Sports Club)
-- 🥏 Ultimate frisbee team captain (Koç Ramses, 2023–2024 season)
-
----
-
-## 📞 Get In Touch
-
-I'm always interested in discussing:
-- Game development (Unity, C#, game architecture)
-- Mobile development (Flutter, React, Swift)
-- Java and design patterns
-- AI-assisted development
-- Collaborative projects
-
-Feel free to reach out through any of my social media links above or via email!
-
-<div align="center">
-
-### Thanks for visiting my profile! 👋
-
-**Always learning, Always building. 🎮**
-
-![Profile Views](https://komarev.com/ghpvc/?username=cago8&color=blueviolet)
-
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Always learning. Always building.">
