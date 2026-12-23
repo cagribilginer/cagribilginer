@@ -35,8 +35,8 @@ Building **PocketPet**, a mobile pet simulation game, in Unity and C#.
       <br><br><code>Flutter</code> <code>Dart</code>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/active.jpg" width="100%" alt="ACTIVE companion chat, AR place card and route map">
-      <h3>ACTIVE</h3>
+      <a href="https://github.com/cagribilginer/active"><img src="./assets/active.jpg" width="100%" alt="ACTIVE companion chat, AR place card and route map"></a>
+      <h3><a href="https://github.com/cagribilginer/active">ACTIVE</a></h3>
       An AR travel companion built by a team of four. I worked on the Flutter app and its native Swift/ARKit layer, where LiDAR depth fades markers behind real buildings.
       <br><br><code>Flutter</code> <code>Swift</code> <code>ARKit</code>
     </td>
