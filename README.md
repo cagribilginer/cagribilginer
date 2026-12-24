@@ -49,10 +49,10 @@ Building **PocketPet**, a mobile pet simulation game, in Unity and C#.
       <br><br><code>Python</code> <code>XGBoost</code> <code>React</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://cagribilginer.github.io/rokuequest/"><img src="./assets/rokuequest.jpg" width="100%" alt="RokueQuest dungeon hall with hero, wizard and inventory"></a>
+      <a href="https://cagribilginer.github.io/rokuequest/"><img src="./assets/rokuequest.jpg" width="100%" alt="RokueQuest in the browser: the hero faces the wizard"></a>
       <h3><a href="https://cagribilginer.github.io/rokuequest/">RokueQuest</a></h3>
-      A dungeon game where you design the halls, then race the clock to find each hidden rune while archers, fighters and wizards get in the way. University team project.
-      <br><br><code>Java</code> <code>JavaFX</code>
+      Play it in your browser. Find the rune by lantern light, dodge, and face the wizard. A new take on a <a href="https://github.com/cagribilginer/RokueQuest-A-Roguelike-Adventure-with-Java">JavaFX game</a> I built with a team of seven at university. <a href="https://github.com/cagribilginer/rokuequest-web">Code</a>
+      <br><br><code>JavaScript</code> <code>Canvas</code>
     </td>
   </tr>
 </table>
